@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="keywords" content="Святний Тимофій, Frontend, HTML">
+    <meta name="description" content="Лабораторна робота №4 з курсу Основи FE-технологій">
+    <title>Святний Т. А. | ІО-34 | Лабораторна №4</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h2>Святний Тимофій Андрійович, група ІО-34</h2>
+    <p><strong>Дата і місце народження:</strong> 18 січня 2005 року, м. Київ</p>
+    <p><strong>Освіта:</strong> СЗШ №36 імені С. П. Корольова; <br>
+        НТУУ «КПІ ім. Ігоря Сікорського» (навчаюсь зараз)
+    </p>
+
+    <h3>Мої хобі:</h3>
+    <!-- Елемент №5 -->
+    <ul id="elem-5" class="clickable">
+        <li>Прогулянки</li>
+        <li>Подорожі</li>
+        <li>Комп’ютерні ігри</li>
+        <li>Спорт</li>
+    </ul>
+
+    <!-- Елемент №6 -->
+    <h3 id="elem-6" class="clickable">Улюблені фільми:</h3>
+    <ol>
+        <li>«Зоряні війни» (усі частини, 1977–2019 рр.)</li>
+        <li>«Хоббіт» та «Володар перснів»</li>
+        <li>«Аватар» (2009 р.)</li>
+    </ol>
+
+    <h3>Моє улюблене місто</h3>
+    <p>Мюнхен — це місто, де гармонійно поєднуються велична історія та сучасний ритм життя.
+        <br>Столиця Баварії вражає архітектурою, парками та атмосферою справжньої Європи.
+        <br>Мені пощастило деякий час жити в Мюнхені, і цей досвід залишив теплі спогади:
+        ранкові прогулянки вздовж Ізару, вечори на площах та відчуття культурної гармонії.
+    </p>
+
+    <div class="image-block">
+        <a href="https://www.muenchen.de/en/home" target="_blank" id="image-link">
+            <img id="main-image" src="Munich.jpg" alt="Фото Мюнхена" width="800" height="600" data-original-width="800">
+        </a>
+
+        <div class="image-controls">
+            <button id="btn-add">Додати</button>
+            <button id="btn-increase">Збільшити</button>
+            <button id="btn-decrease">Зменшити</button>
+            <button id="btn-delete">Видалити</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
